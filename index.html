@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tokir Ansari — Developer</title>
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #121215;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --subtle: #52525b;
+      --border: #27272a;
+      --accent: #e4e4e7;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 5rem 1.5rem;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+    header { margin-bottom: 3.5rem; }
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #fafafa;
+    }
+    .bio {
+      color: var(--muted);
+      margin-top: 0.6rem;
+      font-size: 0.98rem;
+    }
+    section { margin-bottom: 3.25rem; }
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--subtle);
+      margin-bottom: 1.5rem;
+    }
+    .item {
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .item-title {
+      font-weight: 500;
+      font-size: 1rem;
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .item-title:hover { color: #ffffff; text-decoration: underline; }
+    .item-meta { font-size: 0.82rem; color: var(--subtle); font-family: monospace; }
+    .item-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .skills-list span {
+      font-size: 0.82rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 2rem;
+      display: flex;
+      gap: 1.5rem;
+    }
+    footer a {
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    footer a:hover { color: #ffffff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tokir Ansari</h1>
+    <p class="bio">Student & Software Developer. Building fast, minimalist digital products and tools.</p>
+  </header>
+
+  <section>
+    <h2>Selected Projects</h2>
+    <div class="item">
+      <div class="item-header">
+        <a href="https://github.com/TR3955" class="item-title">DevTool / Project 01</a>
+        <span class="item-meta">2026</span>
+      </div>
+      <p class="item-desc">A minimal tool designed to streamline developer workflows and productivity.</p>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <a href="https://github.com/TR3955" class="item-title">Backend API Service</a>
+        <span class="item-meta">2025</span>
+      </div>
+      <p class="item-desc">High-throughput microservice testing efficient data structures and caching.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technologies</h2>
+    <div class="skills-list">
+      <span>JavaScript</span>
+      <span>TypeScript</span>
+      <span>Python</span>
+      <span>React / Next.js</span>
+      <span>Node.js</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <footer>
+    <a href="mailto:trtr05863@gmail.com">Email</a>
+    <a href="https://github.com/TR3955" target="_blank">GitHub</a>
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+  </footer>
+</body>
+</html>
